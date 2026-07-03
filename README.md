@@ -1,4 +1,4 @@
-# 10-k Filings Analysis
+## ANALYSIS OF 10-K Filling on the SEC website
 
 SigmaNLP is a Streamlit-based application designed for performing sentiment analysis on 10-K filings of publicly traded companies. Using advanced natural language processing (NLP) techniques, including FinBERT, SigmaNLP analyzes various sections of 10-K filings to compute sentiment ratings and visualize trends over time. Additionally, it fetches related news articles using NewsAPI to provide additional context for the analyzed company.
 
