@@ -28,7 +28,7 @@ To run SigmaNLP locally, follow these steps:
 ### Clone the Repository
 
 ```bash
-git clone https://github.com/varchan123/sigmanlp.git
+git clone https://github.com/matrixtropper42/Financial-Analysis-of-10-K-reports-using-NLP-.git
 cd sigmanlp
 ```
 
